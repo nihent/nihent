@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="A quiet corner of the internet. A little about Nihent, the things he enjoys, and what matters to him.">
+  <title>Nihent — Personal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="shade" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-content">
+        <p class="eyebrow">A PERSONAL SPACE</p>
+        <h1 id="name">Nihent</h1>
+        <p class="intro" id="intro"></p>
+        <a class="discover" href="#about">Discover <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-foot"><span>INDIA</span><span>EST. 2026</span></div>
+    </section>
+
+    <div class="content-wrap">
+      <section class="section about reveal" id="about">
+        <p class="section-index">01 / ABOUT</p>
+        <div class="section-body">
+          <h2>A little about me.</h2>
+          <p id="aboutText" class="lead"></p>
+        </div>
+      </section>
+
+      <section class="section reveal" id="personality">
+        <p class="section-index">02 / PERSONALITY</p>
+        <div class="section-body">
+          <h2>The way I see things.</h2>
+          <div class="tag-list" id="personalityList"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="love">
+        <p class="section-index">03 / WHAT I LOVE</p>
+        <div class="section-body">
+          <h2>Little things, deeply appreciated.</h2>
+          <div class="simple-grid" id="loveList"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="enjoy">
+        <p class="section-index">04 / WHAT I ENJOY</p>
+        <div class="section-body">
+          <h2>Things that make time feel good.</h2>
+          <div class="simple-grid" id="enjoyList"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="favourites">
+        <p class="section-index">05 / FAVOURITES</p>
+        <div class="section-body">
+          <h2>A few favourites.</h2>
+          <p class="muted note">A space for the things I like most. More to be added over time.</p>
+          <div class="favourites-list" id="favouritesList"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="values">
+        <p class="section-index">06 / VALUES</p>
+        <div class="section-body">
+          <h2>What matters to me.</h2>
+          <div class="values-grid" id="valuesList"></div>
+          <blockquote id="oneLine"></blockquote>
+        </div>
+      </section>
+
+      <footer class="footer reveal" id="social">
+        <div>
+          <p class="section-index">07 / ELSEWHERE</p>
+          <h2>Find me around.</h2>
+        </div>
+        <div class="social-links" id="socialLinks"></div>
+        <p class="copyright">© 2026 · India</p>
+      </footer>
+    </div>
+  </main>
+
+  <nav class="floating-nav" id="floatingNav" aria-label="Section navigation">
+    <a href="#about" aria-label="About" title="About">01</a>
+    <a href="#personality" aria-label="Personality" title="Personality">02</a>
+    <a href="#love" aria-label="What I love" title="What I love">03</a>
+    <a href="#enjoy" aria-label="What I enjoy" title="What I enjoy">04</a>
+    <a href="#favourites" aria-label="Favourites" title="Favourites">05</a>
+    <a href="#values" aria-label="Values" title="Values">06</a>
+    <a href="#social" aria-label="Social links" title="Social links">07</a>
+  </nav>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
