@@ -13,8 +13,7 @@
 i love development in a quiet, peaceful place with my black hot coffee 🌿
 
 🌱 &nbsp;I'm currently learning **WEB DEVELOPMENT**  
-💬 &nbsp;Ask me about **DOCKER, SANDBOX, VPS**  
-😄 &nbsp;Pronouns: **he/him**
+💬 &nbsp;Ask me about **DOCKER, SANDBOX, SERVERS, NETWORKING**
 
 ### 🛠️ Tech Stack
 
@@ -57,9 +56,27 @@ i love development in a quiet, peaceful place with my black hot coffee 🌿
 
 ### 📈 Contribution Graph
 
+
+### 📈 Contribution Graph
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nihent&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img
+    src="https://raw.githubusercontent.com/nihent/nihent/activity-assets/activity-90d.svg"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
 </p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/nihent/nihent/activity-assets/activity-30d.svg">30 Days</a>
+  ·
+  <a href="https://raw.githubusercontent.com/nihent/nihent/activity-assets/activity-90d.svg">90 Days</a>
+  ·
+  <a href="https://raw.githubusercontent.com/nihent/nihent/activity-assets/activity-365d.svg">365 Days</a>
+</p>
+
+### 💭 Dev Quote
+
 
 ### 💭 Dev Quote
 
