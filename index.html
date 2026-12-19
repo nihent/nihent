@@ -5,7 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>My Video</title>
+<title>Nihent</title>
+<meta name="description" content="Somewhere in the quiet. A little about Nihent.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -14,35 +19,194 @@
     box-sizing: border-box;
 }
 
-html, body {
-    width: 100%;
-    height: 100%;
+body {
+    background: #080a0b;
+    color: #f5f1e9;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
     overflow: hidden;
-    background: #000;
 }
 
-video {
+.video-bg {
     position: fixed;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
+    z-index: -3;
+}
+
+.shade {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(90deg,
+        rgba(0,0,0,.78) 0%,
+        rgba(0,0,0,.35) 65%,
+        rgba(0,0,0,.2) 100%),
+        linear-gradient(0deg,
+        rgba(0,0,0,.55),
+        transparent 65%);
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10%;
+    animation: appear 2s ease;
+}
+
+.small {
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #c2b8a7;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(65px, 10vw, 115px);
+    letter-spacing: 2px;
+    line-height: 1.1;
+    text-shadow: 0 0 35px rgba(255,255,255,.12);
+}
+
+h1 span {
+    font-style: italic;
+    color: #d1bda0;
+}
+
+.line {
+    width: 55px;
+    height: 1px;
+    background: #c5ad8c;
+    margin: 35px 0;
+}
+
+.description {
+    max-width: 460px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2.1;
+    color: #e0ddd6;
+}
+
+.quote {
+    margin-top: 35px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: #d2c0a8;
+}
+
+footer {
+    position: fixed;
+    bottom: 30px;
+    left: 10%;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,.55);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    main {
+        padding: 9%;
+    }
+
+    h1 {
+        font-size: 72px;
+    }
+
+    .description {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    footer {
+        left: 9%;
+        bottom: 22px;
+    }
+
+    .shade {
+        background:
+            linear-gradient(90deg,
+            rgba(0,0,0,.68),
+            rgba(0,0,0,.25)),
+            linear-gradient(0deg,
+            rgba(0,0,0,.7),
+            transparent);
+    }
 }
 </style>
 </head>
 
 <body>
 
-<video
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
->
+<video class="video-bg"
+       autoplay
+       muted
+       loop
+       playsinline
+       preload="auto">
     <source src="Video-87227.mp4" type="video/mp4">
 </video>
+
+<div class="shade"></div>
+
+<main>
+
+    <div class="small">
+        Somewhere in the quiet.
+    </div>
+
+    <h1>I'm <span>Nihent.</span></h1>
+
+    <div class="line"></div>
+
+    <div class="description">
+        I find peace in the little things —
+        quiet nights, soft glowing lights,
+        and the gentle sound of rain falling
+        outside my window.
+
+        <br><br>
+
+        A warm cup of tea, a rainy evening,
+        and a little time to get lost in my thoughts.
+        That's my kind of happiness.
+
+        <br><br>
+
+        I guess I'm just someone who finds
+        beauty in the quiet side of life.
+    </div>
+
+    <div class="quote">
+        "Somewhere between the rain and silence."
+    </div>
+
+</main>
+
+<footer>
+    JUST ME, MY THOUGHTS & THE NIGHT.
+</footer>
 
 </body>
 </html>
